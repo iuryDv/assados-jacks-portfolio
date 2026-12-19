@@ -6,21 +6,26 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
-![Performance Mobile](https://img.shields.io/badge/Performance_Mobile-100%2F100-16a34a?style=flat-square)
+![Performance Mobile](https://img.shields.io/badge/Performance_Mobile-99%2F100-16a34a?style=flat-square)
 ![Performance Desktop](https://img.shields.io/badge/Performance_Desktop-100%2F100-16a34a?style=flat-square)
 ![Accessibility](https://img.shields.io/badge/Accessibility-100%2F100-16a34a?style=flat-square)
 ![Best Practices](https://img.shields.io/badge/Best_Practices-100%2F100-16a34a?style=flat-square)
-![SEO](https://img.shields.io/badge/SEO-100%2F100-16a34a?style=flat-square)
+![SEO](https://img.shields.io/badge/SEO-69%2F100-ca8a04?style=flat-square)
+
+*PageSpeed Insights — 19/12/2026. Mediana de três rodadas por perfil.*
 
 Projeto conceitual de um website institucional para uma steak house, desenvolvido com foco em experiência do usuário, identidade visual premium, acessibilidade, responsividade e engenharia de desempenho web.
 
 O projeto reúne uma interface cinematográfica, funcionalidades interativas e estratégias de otimização orientadas por métricas.
 
-> Este repositório representa a versão pública e
-> independente de um projeto fictício de portfólio.
-> Os resultados de desempenho apresentados nesta
-> documentação são históricos. As referências a commits
-> anteriores pertencem ao repositório privado original.
+- **39/39 verificações funcionais aprovadas.**
+- **34/34 arquivos verificados em produção, sem divergências.**
+- [Relatório técnico e evidências da auditoria](docs/performance/PUB-003-relatorio-producao.md).
+
+> Este repositório representa a versão pública e independente de um projeto fictício de portfólio.
+> Os resultados atuais foram obtidos em produção em 19/12/2026.
+> Os resultados históricos estão documentados separadamente, e as referências a commits do ciclo histórico pertencem ao repositório privado original.
+> A pontuação de SEO reflete a restrição intencional de indexação.
 
 ---
 
