@@ -1,0 +1,24 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+
+# Arquivos temporários e logs
+*.log
+*.tmp
+*.bak
+
+# Dependências, caso sejam adicionadas futuramente
+node_modules/
+
+# Arquivos de ambiente e possíveis segredos
+.env
+.env.*
+!.env.example
+
+# Arquivos gerados pelo build
+/dist/

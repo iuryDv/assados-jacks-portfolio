@@ -1,0 +1,1428 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <!-- Configurações -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <title>Assados Jack's | Projeto Front-End</title>
+
+    <meta name="description"
+        content="Projeto conceitual de uma steak house, desenvolvido com foco em experiência do usuário, responsividade, acessibilidade e desempenho web.">
+
+    <meta name="author" content="Iury Silva">
+    <meta name="robots" content="noindex, follow">
+
+    <meta name="theme-color" content="#c1121f">
+
+    <link rel="canonical"
+        href="https://assados-jacks.pages.dev/">
+
+    <!-- Open Graph -->
+
+    <meta property="og:title"
+        content="Assados Jack's | Premium Steak House — Projeto Conceitual">
+
+    <meta property="og:description"
+        content="Projeto de portfólio Front-End com identidade visual premium, funcionalidades interativas e otimização de desempenho web.">
+
+    <meta property="og:type"
+        content="website">
+
+    <meta property="og:site_name"
+        content="Assados Jack's">
+
+    <meta property="og:locale"
+        content="pt_BR">
+
+    <meta property="og:url"
+        content="https://assados-jacks.pages.dev/">
+
+    <meta property="og:image"
+        content="https://assados-jacks.pages.dev/assets/img/og-image.jpg">
+
+    <meta property="og:image:type"
+        content="image/jpeg">
+
+    <meta property="og:image:width"
+        content="1200">
+
+    <meta property="og:image:height"
+        content="630">
+
+    <meta property="og:image:alt"
+        content="Assados Jack's Steak House - Carnes premium preparadas na brasa.">
+
+
+        <!-- PRELOAD HERO POSTER -->
+
+    <link rel="preload"
+        as="image"
+        href="assets/img/hero/poster.webp"
+        fetchpriority="high">
+
+
+    <!-- Identidade Visual e Manifest -->
+
+    <link rel="icon"
+        type="image/x-icon"
+        href="favicon.ico?v=2">
+
+    <link rel="apple-touch-icon"
+        href="assets/icons/icon-192.png">
+
+    <link rel="manifest"
+        href="manifest.json"
+        crossorigin="use-credentials">
+
+    <!-- AOS -->
+
+    <link rel="stylesheet"
+        href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+        integrity="sha384-/rJKQnzOkEo+daG0jMjU1IwwY9unxt1NBw3Ef2fmOJ3PW/TfAg2KXVoWwMZQZtw9"
+        crossorigin="anonymous">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <div id="progress-bar"></div>
+
+    <!-- Loader -->
+
+    <div id="loader">
+
+        <div class="loader-content">
+
+            <h1>Assados Jack's</h1>
+
+            <p>Premium Steak House</p>
+
+            <div class="loader-line">
+
+                <span></span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Botão voltar ao topo -->
+
+    <button id="backToTop" type="button" aria-label="Voltar ao topo">
+        <svg xmlns="http://www.w3.org/2000/svg"
+            width="1em"
+            height="1em"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true">
+            <path d="M6 15L12 9L18 15"/>
+        </svg>
+
+    </button>
+
+    <!-- WhatsApp -->
+
+    <a href="https://wa.me/5531975079621" class="whatsapp-float" target="_blank" rel="noopener noreferrer"
+        aria-label="WhatsApp">
+
+        <svg viewBox="0 0 24 24"
+        width="1em"
+        height="1em"
+        aria-hidden="true">
+
+        <path d="M3 21L4.5 15.7
+                A9.3 9.3 0 1 1 8.3 19.7Z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"/>
+
+        <path d="M8 6.5L10.5 10L9 11.5
+                Q11 15 14 15.5L15.5 13L19 15
+                Q18 20 12 17Q5 13 6.5 8Z"
+            fill="currentColor"/>
+
+    </svg>
+
+    </a>
+
+<!-- ==========================================================
+HEADER
+========================================================== -->
+
+<header id="header">
+
+    <div class="container">
+
+        <a href="index.html" class="logo">
+
+            <h2>ASSADOS JACK'S</h2>
+
+            <span>Premium Steak House</span>
+
+        </a>
+
+        <nav id="nav">
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#sobre">Sobre</a></li>
+
+                <li><a href="#cardapio">Cardápio</a></li>
+
+                <li><a href="#reservas">Reservas</a></li>
+
+                <li><a href="#contato">Contato</a></li>
+
+            </ul>
+
+        </nav>
+
+        <button id="menu-btn"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="nav">
+
+         <svg xmlns="http://www.w3.org/2000/svg"
+                width="1em"
+                height="1em"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                aria-hidden="true">
+
+         <path d="M3 5H21 M3 12H21 M3 19H21"/>
+
+         </svg>
+
+        </button>
+
+    </div>
+
+</header>
+
+
+
+<!-- ==========================================================
+HERO
+========================================================== -->
+<main>
+
+<section id="home" class="hero show">
+
+    <video class="hero-video"
+       autoplay
+       muted
+       loop
+       playsinline
+       poster="assets/img/hero/poster.webp">
+
+    <source src="assets/videos/churrasco-otimizado.mp4"
+            type="video/mp4">
+
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="premium">
+            ★ Premium Steak House ★
+        </span>
+
+        <h1>
+            A Arte do Churrasco
+        </h1>
+
+        <p>
+            Cortes nobres cuidadosamente selecionados,
+            preparados com tradição, excelência e paixão
+            para proporcionar uma experiência gastronômica inesquecível.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#cardapio" class="btn">
+                Ver Cardápio
+            </a>
+
+            <a href="#reservas" class="btn-outline">
+                Fazer Reserva
+            </a>
+
+        </div>
+
+    </div>
+
+<div class="scroll-indicator">
+
+    <span class="scroll-text">
+        Role para descobrir
+    </span>
+
+    <span class="scroll-mouse" aria-hidden="true"></span>
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+     width="1em"
+     height="1em"
+     viewBox="0 0 24 24"
+     fill="none"
+     stroke="currentColor"
+     stroke-width="3"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     aria-hidden="true">
+
+    <path d="M6 9L12 15L18 9"/>
+
+</svg>
+
+</div>
+
+</section>
+
+
+        <!-- =========================
+     SOBRE
+========================= -->
+
+        <section id="sobre" class="section">
+
+            <div class="container">
+
+                <div class="about-container">
+
+                    <div class="about-image" data-aos="fade-right">
+
+                        <img src="assets/img/sobre/sobre.webp"
+                                alt="Churrasqueira da Assados Jack's"
+                                width="1000"
+                                height="1500"
+                                loading="lazy"
+                                decoding="async">
+
+                    </div>
+
+                    <div class="about-content" data-aos="fade-left">
+
+                        <span class="premium">
+                            Uma experiência completa
+                        </span>
+
+                        <h2>
+                            A Arte do Churrasco
+                        </h2>
+
+                        <p>
+                            Na Assados Jack's, cada detalhe é pensado para proporcionar uma experiência gastronômica
+                            inesquecível. Trabalhamos com cortes premium cuidadosamente selecionados, preparados com
+                            técnica, paixão e respeito pela tradição do verdadeiro churrasco.
+                        </p>
+
+                        <p>
+                            Mais do que servir carnes de alta qualidade, buscamos oferecer um ambiente acolhedor,
+                            atendimento de excelência e momentos que fazem nossos clientes quererem voltar sempre.
+                        </p>
+
+                        <a href="#reservas" class="btn">
+                            Fazer Reserva
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =========================
+     CARDÁPIO PREMIUM
+========================= -->
+
+        <section id="cardapio" class="section">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span>Sabores Exclusivos</span>
+
+                    <h2>Cardápio Premium</h2>
+
+                    <p>
+                        Cortes selecionados, preparados com excelência para proporcionar uma experiência gastronômica
+                        inesquecível.
+                    </p>
+
+                </div>
+
+                <div class="menu-grid">
+
+                    <article class="menu-card" data-aos="fade-up">
+
+                        <div class="menu-image">
+
+                            <img src="assets/img/cortes/picanha.webp"
+                                    alt="Picanha Angus"
+                                    width="800"
+                                    height="532"
+                                    loading="lazy"
+                                    decoding="async">
+
+                            <span class="badge premium">Premium</span>
+
+                        </div>
+
+                        <div class="menu-info">
+
+                            <div class="menu-header">
+
+                                <h3>Picanha Angus</h3>
+
+                                <span class="price">R$ 129,90/kg</span>
+
+                            </div>
+
+                            <p>
+                                Corte nobre, extremamente macio, marmorizado e suculento.
+                            </p>
+
+                            <div class="stars">★★★★★</div>
+
+                            <a href="https://wa.me/5531975079621" class="btn-card" target="_blank" rel="noopener noreferrer">
+
+                                Pedir Agora
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <article class="menu-card" data-aos="fade-up" data-aos-delay="150">
+
+                        <div class="menu-image">
+
+                            <img src="assets/img/cortes/costela.webp"
+                                 alt="Costela Angus"
+                                 loading="lazy"
+                                 decoding="async"
+                                 fetchpriority="low">
+
+                            <span class="badge best">Mais Vendido</span>
+
+                        </div>
+
+                        <div class="menu-info">
+
+                            <div class="menu-header">
+
+                                <h3>Costela Angus</h3>
+
+                                <span class="price">R$ 89,90/kg</span>
+
+                            </div>
+
+                            <p>
+                                Assada lentamente por horas, extremamente macia e saborosa.
+                            </p>
+
+                            <div class="stars">★★★★★</div>
+
+                            <a href="https://wa.me/5531975079621" class="btn-card" target="_blank" rel="noopener noreferrer">
+
+                                Pedir Agora
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <article class="menu-card" data-aos="fade-up" data-aos-delay="300">
+
+                        <div class="menu-image">
+
+                            <img src="assets/img/cortes/fraldinha.webp"
+                                    alt="Fraldinha"
+                                    width="1280"
+                                    height="853"
+                                    loading="lazy"
+                                    decoding="async">
+
+                            <span class="badge">Churrasco</span>
+
+                        </div>
+
+                        <div class="menu-info">
+
+                            <div class="menu-header">
+
+                                <h3>Fraldinha</h3>
+
+                                <span class="price">R$ 74,90/kg</span>
+
+                            </div>
+
+                            <p>
+                                Corte macio, sabor marcante e perfeito para qualquer churrasco.
+                            </p>
+
+                            <div class="stars">★★★★★</div>
+
+                            <a href="https://wa.me/5531975079621" class="btn-card" target="_blank" rel="noopener noreferrer">
+
+                                Pedir Agora
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =========================
+     MONTE SEU CHURRASCO
+========================= -->
+
+        <section id="calculadora" class="section">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span>Planejamento Inteligente</span>
+
+                    <h2>Monte Seu Churrasco</h2>
+
+                    <p>
+                        Descubra rapidamente a quantidade ideal de carnes, bebidas e carvão para o seu evento.
+                    </p>
+
+                </div>
+
+                <div class="calculator-container">
+
+                    <div class="calculator-form">
+
+                        <div class="form-group">
+
+                            <label for="pessoas">
+                                Quantas pessoas?
+                            </label>
+
+                            <input type="number" id="pessoas" min="1" placeholder="Ex: 10">
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="tipoCarne">
+                                Tipo de Carne
+                            </label>
+
+                            <select id="tipoCarne">
+
+                                <option value="129.90">
+                                    Picanha Angus
+                                </option>
+
+                                <option value="89.90">
+                                    Costela Premium
+                                </option>
+
+                                <option value="74.90">
+                                    Fraldinha
+                                </option>
+
+                                <option value="64.90">
+                                    Linguiça Artesanal
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <button id="calcularBtn" type="button" class="btn">
+
+                            Calcular
+
+                        </button>
+
+                    </div>
+
+                    <div class="calculator-result">
+
+                        <h3>
+
+                            Resultado
+
+                        </h3>
+
+                        <ul>
+
+                            <li>
+                                🥩 Carne:
+                                <strong id="resultadoCarne">
+                                    -
+                                </strong>
+                            </li>
+
+                            <li>
+                                🔥 Carvão:
+                                <strong id="resultadoCarvao">
+                                    -
+                                </strong>
+                            </li>
+
+                            <li>
+                                🥤 Bebidas:
+                                <strong id="resultadoBebida">
+                                    -
+                                </strong>
+                            </li>
+
+                            <li>
+                                💰 Valor Estimado:
+                                <strong id="resultadoValor">
+                                    -
+                                </strong>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =========================
+     EXPERIÊNCIA JACK'S
+========================= -->
+
+        <section id="experiencia" class="section">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span>Experiência Jack's</span>
+
+                    <h2>Números que refletem nossa paixão</h2>
+
+                    <p>
+                        Indicadores fictícios apresentados exclusivamente
+                        para fins demonstrativos neste projeto de portfólio.
+                    </p>
+
+                </div>
+
+                <div class="stats-grid">
+
+                    <article class="stat-card" data-aos="fade-up">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="currentColor"
+                             aria-hidden="true">
+
+                        <path fill-rule="evenodd"
+                              d="M12 1C14 6 20 9 20 15A8 8 0 1 1 4 15C4 11 7 8 8 5C8 9 10 10 10 10C13 7 13 4 12 1Z M12 12C11 16 8 17 9 19A3.2 3.2 0 0 0 15 18C15 16 13 14 12 12Z"/>
+
+                        </svg>
+
+                        <h3 class="counter" data-target="10">0</h3>
+
+                        <p>Anos de tradição</p>
+
+                    </article>
+
+                    <article class="stat-card" data-aos="fade-up" data-aos-delay="150">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="currentColor"
+                             aria-hidden="true">
+
+                            <circle cx="12" cy="6" r="4"/>
+                            <circle cx="4" cy="8" r="3"/>
+                            <circle cx="20" cy="8" r="3"/>
+
+                            <path d="M5 21V17A7 7 0 0 1 19 17V21Z M0 19V16A5 5 0 0 1 6 11.1A9 9 0 0 0 3 17V19Z M24 19H21V17A9 9 0 0 0 18 11.1A5 5 0 0 1 24 16Z"/>
+
+                        </svg>
+
+                        <h3 class="counter" data-target="5000">0</h3>
+
+                        <p>Clientes satisfeitos</p>
+
+                    </article>
+
+                    <article class="stat-card" data-aos="fade-up" data-aos-delay="300">
+
+                        <svg viewBox="0 0 24 24"
+                            fill="currentColor"
+                            aria-hidden="true">
+
+                            <path d="M12 1L15.4 8L23 9.1L17.5 14.5L18.8 22L12 18.5L5.2 22L6.5 14.5L1 9.1L8.6 8Z"/>
+
+                        </svg>
+
+                        <h3 class="counter" data-target="98">0</h3>
+
+                        <p>Avaliações positivas</p>
+
+                    </article>
+
+                    <article class="stat-card" data-aos="fade-up" data-aos-delay="450">
+
+                       <svg viewBox="0 0 24 24"
+                            fill="currentColor"
+                            aria-hidden="true">
+
+                            <path d="M3 1H9L13 8L9 10Z M15 1H21L15 10L11 8Z"/>
+
+                            <path fill-rule="evenodd"
+                                d="M12 9A7 7 0 1 0 12 23A7 7 0 1 0 12 9Z M12 11.5L13.4 14.4L16.6 14.9L14.3 17.1L14.8 20.3L12 18.8L9.2 20.3L9.7 17.1L7.4 14.9L10.6 14.4Z"/>
+
+                       </svg>
+
+                        <h3 class="counter" data-target="100">0</h3>
+
+                        <p>% carnes Premium</p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =========================
+     FEEDBACK DOS CLIENTES
+========================= -->
+
+        <section id="feedback" class="section">
+
+            <div class="container">
+
+            <div class="section-title">
+
+                <span>Depoimentos ilustrativos</span>
+
+                <h2>Experiências que falam por nós</h2>
+
+                <p>
+                    Os perfis, imagens e depoimentos apresentados
+                    nesta seção são fictícios e possuem finalidade
+                    exclusivamente demonstrativa.
+                </p>
+
+            </div>
+
+
+                <div class="feedback-grid">
+
+                    <article class="feedback-card" data-aos="fade-up">
+
+                    <img src="assets/img/clientes/cliente1.webp"
+                        alt="Avatar ilustrativo masculino"
+                        width="300"
+                        height="450"
+                        loading="lazy"
+                        decoding="async">
+                        <div class="stars">★★★★★</div>
+
+                        <h3>Alfredo Ventura</h3>
+
+                        <p>
+                            "Melhor churrasco da cidade. Atendimento impecável e carnes de excelente qualidade."
+                        </p>
+
+                    </article>
+
+                    <article class="feedback-card" data-aos="fade-up" data-aos-delay="150">
+
+                    <img src="assets/img/clientes/cliente2.webp"
+                        alt="Avatar ilustrativo feminino"
+                        width="300"
+                        height="450"
+                        loading="lazy"
+                        decoding="async">
+
+                        <div class="stars">★★★★★</div>
+
+                        <h3>Rosana Teixeira</h3>
+
+                        <p>
+                            "Ambiente sofisticado, cortes incríveis e um atendimento que realmente faz toda a diferença."
+                        </p>
+
+                    </article>
+
+                    <article class="feedback-card" data-aos="fade-up" data-aos-delay="300">
+
+                    <img src="assets/img/clientes/cliente3.webp"
+                        alt="Avatar ilustrativo feminino"
+                        width="300"
+                        height="300"
+                        loading="lazy"
+                        decoding="async">
+
+                        <div class="stars">★★★★★</div>
+
+                        <h3>Cíntia Gomes</h3>
+
+                        <p>
+                            "Experiência excelente. Sem dúvida uma das melhores churrascarias que já visitei."
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =========================
+     GALERIA
+========================= -->
+
+        <section id="galeria" class="section">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span>Momentos Especiais</span>
+
+                    <h2>Nossa Galeria</h2>
+
+                    <p>
+                        Conheça um pouco da experiência Assados Jack's através dos nossos cortes, pratos e ambiente.
+                    </p>
+
+                </div>
+
+                <div class="gallery-grid">
+
+                    <figure class="gallery-item" data-aos="zoom-in">
+                    <img src="assets/img/galeria/galeria1.webp" alt="Picanha Angus" loading="lazy">
+                    </figure>
+
+                    <figure class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/img/galeria/galeria2.webp" alt="Costela Angus" loading="lazy">
+                    </figure>
+
+                    <figure class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/img/galeria/galeria5.webp" alt="Fraldinha Premium" loading="lazy">
+                    </figure>
+
+                    <figure class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="assets/img/galeria/kit-churrasco.webp" alt="Kit Churrasco" loading="lazy">
+                    </figure>
+
+                    <figure class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="assets/img/galeria/linguica.webp" alt="Linguiça Artesanal" loading="lazy">
+                    </figure>
+
+                    <figure class="gallery-item" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="assets/img/galeria/galeria4.webp" alt="Assados Jack's" loading="lazy">
+                    </figure>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =========================
+     RESERVAS
+========================= -->
+
+        <section id="reservas" class="section">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span>Reserve sua experiência</span>
+
+                    <h2>Agende sua mesa</h2>
+
+                    <p>
+                        Projeto demonstrativo. Utilize dados fictícios.
+                        Esta ação não realiza uma reserva comercial.
+                    </p>
+
+                </div>
+
+                <form id="reservaForm" class="reservation-form">
+
+                    <div class="input-group">
+
+                        <label for="nome">Nome</label>
+
+                        <input type="text" id="nome" placeholder="Digite seu nome" required>
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label for="telefone">
+                            Telefone
+                        </label>
+
+                        <input type="tel" id="telefone" placeholder="(00) 00000-0000" required>
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label for="data">
+                            Data
+                        </label>
+
+                        <input type="date" id="data" title="Escolha a data da reserva" required>
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label for="hora">
+                            Horário
+                        </label>
+
+                        <input type="time" id="hora" title="Escolha o horário da reserva" required>
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label for="pessoasReserva">
+                            Pessoas
+                        </label>
+
+                        <input type="number" id="pessoasReserva" min="1" placeholder="Ex: 4" required>
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label for="observacoes">
+                            Observações
+                        </label>
+
+                        <textarea id="observacoes" rows="5" placeholder="Alguma observação?"></textarea>
+
+                    </div>
+
+                    <button type="submit" class="btn">
+                        Reservar pelo WhatsApp
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- =========================
+     CONTATO
+========================= -->
+
+        <section id="contato" class="section show">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span>Fale Conosco</span>
+
+                    <h2>Entre em Contato</h2>
+
+                    <p>
+                        Estamos prontos para atender você. Faça sua reserva ou tire suas dúvidas pelos nossos canais.
+                    </p>
+
+                </div>
+
+                <div class="contatos">
+
+                    <a href="https://wa.me/5531975079621" target="_blank" rel="noopener noreferrer">
+
+                       <svg viewBox="0 0 24 24"
+                            width="1em"
+                            height="1em"
+                            aria-hidden="true">
+
+                            <path d="M3 21L4.5 15.7
+                                    A9.3 9.3 0 1 1 8.3 19.7Z"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linejoin="round"/>
+
+                            <path d="M8 6.5L10.5 10L9 11.5
+                                    Q11 15 14 15.5L15.5 13L19 15
+                                    Q18 20 12 17Q5 13 6.5 8Z"
+                                fill="currentColor"/>
+
+                        </svg>
+
+                        <div>
+
+                            <h3>WhatsApp</h3>
+
+                            <p>(31) 97507-9621</p>
+
+                        </div>
+
+                    </a>
+
+                    <a href="tel:+5531975079621">
+                   <svg viewBox="0 0 24 24"
+                        fill="currentColor"
+                        aria-hidden="true">
+
+                        <path d="M6.6 1.5L10 7.5L7 10.5
+                                C8.5 13.5 10.5 15.5 13.5 17
+                                L16.5 14L22.5 17.4L22 21
+                                C21.8 22.3 20.7 23 19.4 23
+                                C9.2 22.2 1.8 14.8 1 4.6
+                                C1 3.3 1.7 2.2 3 2Z"/>
+
+                    </svg>
+
+                        <div>
+
+                            <h3>Telefone</h3>
+
+                            <p>(31) 97507-9621</p>
+
+                        </div>
+
+                    </a>
+
+                    <a class="social-demo">
+
+                       <svg viewBox="0 0 24 24"
+                            width="1em"
+                            height="1em"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            aria-hidden="true">
+
+                            <rect x="3" y="3"
+                                width="18" height="18"
+                                rx="5"/>
+
+                            <circle cx="12" cy="12" r="4"/>
+
+                            <circle cx="17.5" cy="6.5" r="1"
+                                    fill="currentColor"
+                                    stroke="none"/>
+
+                        </svg>
+
+                        <div>
+
+                            <h3>Instagram</h3>
+
+                            <p>Perfil demonstrativo</p>
+
+                        </div>
+
+                    </a>
+
+                    <a href="#localizacao">
+
+                       <svg viewBox="0 0 24 24"
+                            fill="currentColor"
+                            aria-hidden="true">
+
+                            <path fill-rule="evenodd"
+                                d="M12 1A8 8 0 0 0 4 9
+                                    C4 15 12 23 12 23
+                                    S20 15 20 9A8 8 0 0 0 12 1Z
+                                    M12 5A4 4 0 1 0 12 13
+                                    A4 4 0 1 0 12 5Z"/>
+
+                        </svg>
+
+                        <div>
+
+                            <h3>Endereço</h3>
+
+                            <p>Av. ilustrativa, nº 123 - Belo Horizonte - MG</p>
+
+                        </div>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================================
+     LOCALIZAÇÃO
+========================================================== -->
+
+
+        <section id="localizacao" class="section location">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span>Venha nos visitar</span>
+
+                    <h2>Onde Estamos</h2>
+
+                    <p>
+                        Uma experiência gastronômica que valoriza
+                        o sabor, a qualidade e o conforto.
+                    </p>
+
+                </div>
+
+                <div class="location-content">
+
+                    <div class="location-info">
+
+                        <h3>📍 Assados Jack's</h3>
+
+                        <p>
+                            Belo Horizonte - MG<br>
+                            Localização ilustrativa
+                        </p>
+
+                        <p>
+                            <strong>Funcionamento</strong><br>
+
+                            Segunda a Domingo<br>
+
+                            11:00 às 15:00<br>
+
+                            Horário demonstrativo
+                        </p>
+
+                    </div>
+
+                    <div class="map map-demo">
+
+                    <svg viewBox="0 0 24 24"
+                        fill="currentColor"
+                        aria-hidden="true">
+
+                        <path d="M1 5L7 2V19L1 22Z
+                                M9 3L15 6V22L9 19Z
+                                M17 6L23 3V19L17 22Z"/>
+
+                        <path fill-rule="evenodd"
+                            stroke="var(--black-card)"
+                            stroke-width="1.3"
+                            d="M12 0A6 6 0 0 0 6 6
+                                C6 10 12 16 12 16
+                                S18 10 18 6A6 6 0 0 0 12 0Z
+                                M12 3A2.5 2.5 0 1 0 12 8
+                                A2.5 2.5 0 1 0 12 3Z"/>
+
+                    </svg>
+
+                        <h3>Localização ilustrativa</h3>
+
+                        <p>
+                            Projeto demonstrativo desenvolvido
+                            para portfólio.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        </main>
+        <!-- ==========================================================
+FOOTER
+========================================================== -->
+
+<footer id="footer">
+
+    <div class="container footer-content">
+
+        <!-- Marca -->
+
+        <div class="footer-brand">
+
+            <h2>
+                ASSADOS JACK'S
+            </h2>
+
+            <p>
+                Carnes Premium, tradição e excelência em cada detalhe.
+                Uma experiência gastronômica criada para quem aprecia
+                o verdadeiro churrasco.
+            </p>
+
+            <div class="footer-social">
+
+                <a class="social-demo" aria-hidden="true">
+
+                   <svg viewBox="0 0 24 24"
+                        width="1em"
+                        height="1em"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        aria-hidden="true">
+
+                        <rect x="3" y="3"
+                            width="18" height="18"
+                            rx="5"/>
+
+                        <circle cx="12" cy="12" r="4"/>
+
+                        <circle cx="17.5" cy="6.5" r="1"
+                                fill="currentColor"
+                                stroke="none"/>
+
+                    </svg>
+
+                </a>
+
+                <a class="social-demo" aria-hidden="true">
+
+                   <svg viewBox="0 0 24 24"
+                        width="1em"
+                        height="1em"
+                        fill="currentColor"
+                        aria-hidden="true">
+
+                        <path d="M14 24V14H18L19 9H14V6
+                                Q14 4 16 4H19V0H15
+                                Q9 0 9 6V9H5V14H9V24Z"/>
+
+                    </svg>
+
+                </a>
+
+                <a href="https://wa.me/5531975079621"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="WhatsApp">
+
+               <svg viewBox="0 0 24 24"
+                    width="1em"
+                    height="1em"
+                    aria-hidden="true">
+
+                    <path d="M3 21L4.5 15.7
+                            A9.3 9.3 0 1 1 8.3 19.7Z"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"/>
+
+                    <path d="M8 6.5L10.5 10L9 11.5
+                            Q11 15 14 15.5L15.5 13L19 15
+                            Q18 20 12 17Q5 13 6.5 8Z"
+                        fill="currentColor"/>
+
+                </svg>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Navegação -->
+
+        <div class="footer-links">
+
+            <h3>
+                Navegação
+            </h3>
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#sobre">Sobre</a></li>
+
+                <li><a href="#cardapio">Cardápio</a></li>
+
+                <li><a href="#calculadora">Calculadora</a></li>
+
+                <li><a href="#reservas">Reservas</a></li>
+
+                <li><a href="#contato">Contato</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- Contato -->
+
+        <div class="footer-contact">
+
+            <h3>
+                Contato
+            </h3>
+
+            <p>
+
+        <svg viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true">
+
+            <path fill-rule="evenodd"
+                d="M12 1A8 8 0 0 0 4 9
+                    C4 15 12 23 12 23
+                    S20 15 20 9A8 8 0 0 0 12 1Z
+                    M12 5A4 4 0 1 0 12 13
+                    A4 4 0 1 0 12 5Z"/>
+
+        </svg>
+
+                Av. ilustrativa 123
+
+            </p>
+
+            <p>
+
+        <svg viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true">
+
+            <path d="M6.6 1.5L10 7.5L7 10.5
+                    C8.5 13.5 10.5 15.5 13.5 17
+                    L16.5 14L22.5 17.4L22 21
+                    C21.8 22.3 20.7 23 19.4 23
+                    C9.2 22.2 1.8 14.8 1 4.6
+                    C1 3.3 1.7 2.2 3 2Z"/>
+
+        </svg>
+
+                (31) 97507-9621
+
+            </p>
+
+            <p>
+
+               <svg viewBox="0 0 24 24"
+                    width="1em"
+                    height="1em"
+                    aria-hidden="true">
+
+                    <path d="M3 21L4.5 15.7
+                            A9.3 9.3 0 1 1 8.3 19.7Z"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"/>
+
+                    <path d="M8 6.5L10.5 10L9 11.5
+                            Q11 15 14 15.5L15.5 13L19 15
+                            Q18 20 12 17Q5 13 6.5 8Z"
+                        fill="currentColor"/>
+
+                </svg>
+
+                (31) 97507-9621
+
+            </p>
+
+        </div>
+
+        <!-- Funcionamento -->
+
+        <div class="footer-hours">
+
+            <h3>
+                Funcionamento
+            </h3>
+
+            <p>Segunda a Domingo</p>
+
+            <p>11:00 às 23:00</p>
+
+            <p>Feriados: horário normal</p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+
+            © 2026 Assados Jack's • Todos os direitos reservados.
+
+        </p>
+
+        <p>
+
+            Crafted by
+            <strong>Iury Silva</strong>
+
+        </p>
+
+        <p class="portfolio-notice">
+             Projeto conceitual desenvolvido para portfólio.
+             Sem finalidade comercial.
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- Scripts -->
+
+<script src="js/script.js" defer></script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"
+        integrity="sha384-n1AULnKdMJlK1oQCLNDL9qZsDgXtH6jRYFCpBtWFc+a9Yve0KSoMn575rk755NJZ"
+        crossorigin="anonymous"
+        defer>
+</script>
+
+</body>
+
+</html>
