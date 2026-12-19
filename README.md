@@ -341,6 +341,48 @@ rollback devidamente documentados.
 
 ---
 
+## 📊 Resultados atuais de desempenho — produção
+
+Auditoria realizada em **19 de dezembro de 2026**, na versão pública regularizada, utilizando o Google PageSpeed Insights.
+
+- **Commit avaliado:** `6dbeb35`
+- **Deployment:** `9f4806a5`
+- **Metodologia:** três rodadas por perfil, consolidadas pela mediana.
+
+### Pontuações consolidadas
+
+| Categoria | Mobile | Desktop |
+| --- | ---: | ---: |
+| Desempenho | 99/100 | 100/100 |
+| Acessibilidade | 100/100 | 100/100 |
+| Práticas recomendadas | 100/100 | 100/100 |
+| SEO | 69/100 | 69/100 |
+| Navegação agêntica | 2/4 | 2/4 |
+
+### Métricas de carregamento
+
+| Métrica | Mobile | Desktop |
+| --- | ---: | ---: |
+| First Contentful Paint (FCP) | 1,5 s | 0,4 s |
+| Largest Contentful Paint (LCP) | 1,5 s | 0,4 s |
+| Total Blocking Time (TBT) | 0 ms | 0 ms |
+| Cumulative Layout Shift (CLS) | 0,020 | 0,046 |
+| Speed Index | 2,6 s | 1,0 s |
+
+As 30 medições individuais permaneceram na faixa verde do Lighthouse.
+
+A pontuação de SEO reflete a restrição intencional de indexação do projeto demonstrativo.
+
+Os resultados são provenientes de testes de laboratório, sem dados de campo disponíveis.
+
+### Evidências da versão pública
+
+- [Relatório técnico completo — PUB-003](docs/performance/PUB-003-relatorio-producao.md)
+- [PageSpeed Insights — terceira rodada Mobile](docs/performance/evidencias-pub-003/mobile-r3.webp)
+- [PageSpeed Insights — terceira rodada Desktop](docs/performance/evidencias-pub-003/desktop-r3.webp)
+
+---
+
 ## 📊 Resultados históricos de desempenho
 
 Auditoria realizada em **05 de dezembro de 2026**, utilizando o Google PageSpeed Insights na versão publicada do projeto.
@@ -398,9 +440,7 @@ As evidências originais da auditoria realizada em
 05/12/2026 permanecem preservadas no repositório
 privado de desenvolvimento.
 
-Novas evidências serão incorporadas a esta edição
-pública após a validação em produção da versão
-regularizada.
+As evidências da edição pública estão disponíveis no [relatório de auditoria em produção](docs/performance/PUB-003-relatorio-producao.md).
 
 ### Observações sobre as auditorias
 
@@ -479,7 +519,9 @@ assados-jacks/
 │   │   ├── PERF-001.4-relatorio.md
 │   │   ├── PERF-001.5.1-relatorio.md
 │   │   ├── PERF-001.5.3-relatorio.md
-│   │   └── PERF-001.6-relatorio.md
+│   │   ├── PERF-001.6-relatorio.md
+│   │   ├── PUB-003-relatorio-producao.md
+│   │   └── evidencias-pub-003/
 │   └── ENC-001-encerramento.md
 ├── js/
 │   └── script.js
@@ -522,7 +564,7 @@ O projeto não exige instalação de pacotes npm ou compilação para sua execu�
 
 O projeto utiliza Git para controle de versões, GitHub para armazenamento do código-fonte e Cloudflare Pages para hospedagem.
 
-As atualizações são publicadas automaticamente a partir da branch `main`, por meio da integração entre GitHub e Cloudflare Pages.
+As implantações automáticas estão desativadas. A publicação da versão pública ocorre manualmente a partir da branch `main`, utilizando o Wrangler e o diretório `dist/`, gerado pelo comando `bash build.sh`.
 
 ### Fluxo de desenvolvimento
 
@@ -536,7 +578,13 @@ Revisão das alterações
 Commit
         ↓
 GitHub
-        ↓
+    ↓
+Build local (bash build.sh)
+    ↓
+Homologação (quando aplicável)
+    ↓
+Deploy manual com Wrangler
+    ↓
 Cloudflare Pages
         ↓
 Validação em produção
@@ -581,7 +629,7 @@ Os perfis de avaliação, indicadores comerciais e informações de localizaçã
 
 A integração com WhatsApp é mantida para demonstração técnica, sem confirmação de reservas comerciais.
 
-A indexação pelos mecanismos de busca encontra-se temporariamente desativada por meio da diretiva `noindex`, até a conclusão da revisão de licenciamento e dos direitos de utilização dos recursos visuais. O acesso direto ao website permanece disponível.
+A indexação pelos mecanismos de busca é intencionalmente desativada por meio da diretiva `noindex`, considerando a natureza fictícia e demonstrativa do estabelecimento. O acesso direto ao website permanece disponível.
 
 ---
 
